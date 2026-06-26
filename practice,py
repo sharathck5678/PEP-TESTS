@@ -1,0 +1,45 @@
+# class Vehicle:
+#     def __init__(self, model, year):
+#         self.model = model
+#         self.year = year
+#         self.color = None  
+
+#         class_variable = "Vehicle"  
+
+#         def start_engine(self):  
+#             return f"{self.model} engine started"
+
+#         @classmethod
+#         def from_year(cls, year):  
+#             return cls("Unknown", year)
+        
+# class Car(Vehicle):
+#     def __intint__(self, airbags):
+#         self.airbags=airbags
+# class Rectangle:
+#     def __init__(self,l,b):
+#         self.l=l
+#         self.b=b
+#         def area(self):
+#             return self.l*self.b
+#         def __add__(self, other):
+#             return self.area()+other.area()
+# def greet():
+#     print("Hello, World!")
+# def wrapper(func):
+#     def inner(*args, **kwargs):
+#         print("Before function call")
+#         result = func(*args, **kwargs)
+#         print("After function call")
+#         return result
+#     return inner
+# greet()
+def add(x,y):
+    return x+y
+def wrapper(func):
+    def inner():
+        print("Before function call")
+        func()
+        print("After function call")
+    return inner
+print(add(2,3))
